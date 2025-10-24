@@ -43,7 +43,7 @@ object AppModule {
     @Singleton
     fun provideRoomDatabase(app: Application): UserRoomDatabase =
         Room.databaseBuilder(app, UserRoomDatabase::class.java, "user_database")
-            .fallbackToDestructiveMigration()
+            .fallbackToDestructiveMigration(false)
             .build()
 
     @Provides
