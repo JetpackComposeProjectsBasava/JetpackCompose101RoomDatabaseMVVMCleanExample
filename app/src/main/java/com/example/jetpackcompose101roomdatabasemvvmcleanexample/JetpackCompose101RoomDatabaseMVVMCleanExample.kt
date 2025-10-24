@@ -1,0 +1,7 @@
+package com.example.jetpackcompose101roomdatabasemvvmcleanexample
+
+import android.app.Application
+import dagger.hilt.android.HiltAndroidApp
+
+@HiltAndroidApp
+class JetpackCompose101RoomDatabaseMVVMCleanExample: Application()
